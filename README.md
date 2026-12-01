@@ -1,0 +1,1 @@
+ Habit Tracker, a tool designed to help people build consistent routines, track their daily habits, monitor their progress, and stay accountable to their personal goals. It addresses a common challenge: turning good intentions into sustainable habits through a simple and organised tracking experience.
